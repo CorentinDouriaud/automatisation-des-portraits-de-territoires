@@ -1,0 +1,83 @@
+# Population active et caractéristiques économiques
+
+::: logoTopRightTitre
+![](_extensions/insee-clair/ressources/img/logo_Regions/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_RVB.png)
+:::
+
+##  Evolution de l'emploi
+```{r}
+chemin_tissu_economique_rds <- "D-Tissu economique/rds"
+readRDS(file.path(chemin_sorties_figures,chemin_tissu_economique_rds,"bar_race_emploi.rds"))
+```
+::: notes-graphique
+**Champ :** `r depart_ `  **Source :** Insee, Estimation d'emplois. Traitements : Insee.
+:::
+
+## Emploi au lieu de travail par secteur d'activité (NA38)
+
+```{r}
+readRDS(file.path(chemin_sorties_figures,chemin_tissu_economique_rds,"diagramme_batons_secteur_emploi.rds"))
+```
+::: notes-graphique
+**Champ :** `r depart_ `
+
+**Source :** Insee, Flores 2024. Traitements : Insee.
+:::
+
+##  Indice de spécificité sectorielle en NA38 pour les 20 principaux secteurs
+
+```{r}
+readRDS(file.path(chemin_sorties_figures,chemin_tissu_economique_rds,"diagramme_specificite_secteur.rds"))
+```
+::: notes-graphique
+**Champ :** `r depart_ `  **Source :** Insee, Flores 2024. Traitements : Insee.
+:::
+
+## Répartition des postes par sphère d’activité et appartenance au domaine public
+
+::: {.panel-tabset}
+
+
+### Tableau
+
+```{r}
+readRDS(file.path(chemin_sorties_figures,chemin_tissu_economique_rds,"tableau_reactable_prive_public.rds"))
+```
+
+### Graphique
+
+```{r}
+readRDS(file.path(chemin_sorties_figures,chemin_tissu_economique_rds,"sunburst_sphere_public_prive.rds"))
+```
+::: 
+
+
+::: notes-graphique
+**Champ :** `r depart_ ` 
+
+**Source :** Insee, Flores 2024. Traitements : Insee.
+:::
+
+## Principaux établissements
+
+```{r}
+readRDS(file.path(chemin_sorties_figures,chemin_tissu_economique_rds,"tableau_reactable_gros_employeurs.rds"))
+```
+
+::: notes-graphique
+**Champ :** `r depart_ ` 
+
+**Source :** Insee, Flores 2024. Traitements : Insee.
+:::
+
+<!-- ## Carte de population test -->
+
+<!-- ```{r} -->
+<!-- readRDS(file.path(chemin_sorties_figures,chemin_tissu_economique_rds,"carte_ronds_tcam.rds")) -->
+<!-- ``` -->
+
+<!-- ::: notes-graphique -->
+<!-- **Champ :** `r depart_ `  -->
+
+<!-- **Source :** Insee, Recensement de la population 2023. Traitements : Insee. -->
+<!-- ::: -->

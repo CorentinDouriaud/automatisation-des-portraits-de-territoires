@@ -1,0 +1,85 @@
+---
+title: "Le département de l'Isère<br>"
+subtitle: "Quelques points de vue de l'Insee<br>"
+author: '<span style="display:inline-block; text-align:right;">**Jérôme Harnois**<br>Directeur régional<br>Insee Auvergne-Rhône-Alpes</span>'
+date: today
+date-format: "DD/MM/YYYY"
+params:
+  dep: "38" 
+  versionSL42: "26_2"
+format:
+  insee-clair-revealjs:
+    center: false
+
+custom-toc: true
+slide-tone: false
+chalkboard: false
+jump-to-slide: true
+mouse-wheel: false
+transition: slide
+
+embed-resources: true
+
+editor:
+  render-on-save: false
+---
+
+```{r}
+#| label: setup
+#| include: false
+source("R/2_fonctions/fonctions.R")
+source("R/5_rendu_qmd/constantes.R")
+source("R/5_rendu_qmd/fonctions_rendus_qmd.R")
+dep <- params$dep
+niveau <- "dep" 
+versionSL42_ <- paste0("20", sub("^V", "", params$versionSL42))
+depart_ <- noms_departements(dep)
+depart <- dep
+territoire_ <- depart_
+
+# Chemin de récupération des fichiers RDS
+chemin_sorties_figures <- file.path(
+  "V:/DR69-SED69/automatisation-des-portraits-de-territoires-donnees", "entrees_quarto", versionSL42_, niveau, territoire_)
+```
+
+```{r}
+#| child: "qmd/01 - Topographie.qmd"
+#| eval: true
+```
+
+```{r}
+#| child: "qmd/02 - Dynamiques démographiques.qmd"
+#| eval: true
+```
+
+```{r}
+#| child: "qmd/03 - Accès aux équipements.qmd"
+#| eval: true
+#| 
+```
+
+```{r}
+#| child: "qmd/04 - Population active et caractéristiques économiques.qmd"
+#| eval: true
+```
+
+```{r}
+#| child: "qmd/05 - Pauvreté et niveau de vie.qmd"
+#| eval: true
+```
+
+#  {#pageDeFin .unnumbered .backgroundPageFinale data-menu-title="Page finale"}
+
+:::::: {.columns .coordonneesFinales}
+::: {.column .gauche .coordonnees width="30%"}
+- **Jérôme Harnois**
+- Directeur régional
+- Insee Auvergne-Rhône-Alpes
+:::
+
+::: {.column .coordonnees .milieu width="30%"}
+:::
+
+::: {.column .coordonnees .droite width="30%"}
+:::
+::::::

@@ -1,0 +1,39 @@
+# Accès aux équipements
+
+::: logoTopRightTitre
+![](_extensions/insee-clair/ressources/img/logo_Regions/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_RVB.png)
+:::
+
+##  Accès aux médecins
+```{r}
+chemin_acces_equip <- "B-Population"
+knitr::include_graphics(file.path(chemin_sorties_figures,chemin_acces_equip,"cartes","B.8 - Médecins généralistes.png"))
+```
+
+::: notes-graphique
+**Champ :** `r depart_ `  **Source :** Insee, Base permanente des équipements
+:::
+
+##  Accès aux pharmacies
+```{r}
+knitr::include_graphics(file.path(chemin_sorties_figures,chemin_acces_equip,"cartes","B.8 - Pharmacies.png"))
+```
+::: notes-graphique
+**Champ :** `r depart_ `  **Source :** Insee, Base permanente des équipements
+:::
+
+##  Grilles de densité
+```{r}
+knitr::include_graphics(file.path(chemin_sorties_figures,chemin_acces_equip,"cartes","B.7 - Grille de densité communale et infrastructures.png"))
+```
+::: notes-graphique
+**Champ :** `r depart_ `  **Source :** Insee, Base permanente des équipements
+:::
+
+##  Pyramide des ages
+```{r}
+knitr::include_graphics(file.path(chemin_sorties_figures,chemin_acces_equip,"cartes",paste0("Pyramide_ages_",depart_,"_2023.png")))
+```
+::: notes-graphique
+**Champ :** `r depart_ `  **Source :** Insee, Base permanente des équipements
+:::

@@ -1,0 +1,36 @@
+﻿# Fichiers de session R et RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# Cache et fichiers temporaires de Quarto
+.quarto/
+/.quarto/
+*_files/
+*_cache/
+*.quarto_ipynb
+rendu.log
+
+# Environnement renv : on versionne renv.lock, pas la biblioth�que
+renv/library/
+renv/local/
+renv/staging/
+
+# Scripts jetables de d�bogage
+index_debug.R
+test_rendu.R
+**/*.quarto_ipynb
+
+#Fichiers à ne pas pousser
+*.pdf
+*.html
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.odt
+*.ods
+*.doc
+*.docx

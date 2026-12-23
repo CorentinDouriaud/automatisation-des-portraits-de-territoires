@@ -1,0 +1,23 @@
+project:
+  type: default
+  title: "Présentation quarto-Insee"
+  render:
+    - "index.qmd"
+  output-dir: sorties_html
+  resources:
+    - "R/4_sorties_figures/"
+
+format:
+  insee-clair-revealjs: default
+
+fig-cap-location: bottom
+
+from: markdown+emoji
+lang: "fr"
+
+execute:
+  echo: false
+  cache: false
+  message: false
+  warning: false
+  error: true
